@@ -1,0 +1,15 @@
+{
+  "slug": "weixin-article-writer",
+  "name": "微信公众号写作工具",
+  "version": "3.0.11",
+  "installedAt": 1795688589334,
+  "source": "skillhub",
+  "namespace": "user_33ddb46a",
+  "canonicalName": "@user_33ddb46a/weixin-article-writer",
+  "iconSource": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/5a1e9830-80e4-4cbb-8d00-cee893ca9555.png",
+  "labels": {
+    "requires_api_key": "false"
+  },
+  "iconLocalPath": "/Users/zhaojie/.workbuddy/skills/weixin-article-writer__skillhub/_icon.png",
+  "iconDownloadedFrom": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/5a1e9830-80e4-4cbb-8d00-cee893ca9555.png"
+}
